@@ -26,6 +26,22 @@ proxies:
   cipher: 2022-blake3-aes-256-gcm
   password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - xiaohe
+  server: 6a134ba3-tpneo0-txkkcl-1fli7.hk3.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0abd5d38-fdf1-11ed-bade-f23c91369f2d
+  sni: 6a134ba3-tpneo0-txkkcl-1fli7.hk3.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - xiaohe
+  server: 31.57.248.176
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: b0917015b656b3dd2286b5633af0c5c1
+  sni: www.bing.com#馃嚟馃嚢|hk|@wxgqlfx|147
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaohe
   server: 152.32.254.68
   port: 5010
   udp: true
@@ -35,53 +51,37 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - xiaohe
-  server: 573388db-tpneo0-traezq-1t5n1.hk3.hyhuawei.com
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - xiaohe
+  server: 51c3e4a7-tpneo0-typ01r-1p0be.nw4.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
-  sni: 573388db-tpneo0-traezq-1t5n1.hk3.hyhuawei.com
+  password: 55cce5a4-56b7-11ee-af82-f23c9164ca5d
+  sni: 51c3e4a7-tpneo0-typ01r-1p0be.nw4.hyhuawei.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaohe
-  server: 31.57.248.176
-  port: 50160
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaohe
+  server: 202.146.222.29
+  port: 443
   udp: true
   type: hysteria2
-  password: b0917015b656b3dd2286b5633af0c5c1
-  sni: 31.57.248.176
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - xiaohe
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - xiaohe
   server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: https%3a%2f%2ft.me%2fclashv8
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaohe
-  server: 202.146.222.174
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2🇨🇳
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - xiaohe
-  server: 95b2376e-tpneo0-twjnjx-1q9g2.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  sni: 95b2376e-tpneo0-twjnjx-1q9g2.nw4.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - xiaohe
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: google.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 11 - xiaohe
   server: 91.199.84.134
@@ -93,6 +93,17 @@ proxies:
   servername: kuruish.org
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 12 - xiaohe
+  server: 156.245.232.239
+  port: 35043
+  udp: true
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - xiaohe
   server: 154.40.61.186
   port: 8443
   udp: true
@@ -101,28 +112,51 @@ proxies:
   tls: true
   servername: senflarelink-node-wj1gsa.pages.dev
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /flow=fp=chrome
     headers:
       Host: senflarelink-node-wj1gsa.pages.dev
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - xiaohe
-  server: 43.255.156.18
-  port: 8443
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - xiaohe
+  server: vl-x1.qz10086.top
+  port: 38000
   udp: true
   type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
+  flow: xtls-rprx-vision
   tls: true
-  servername: senflarelink-node-8f0f7s.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: G_ZnxiPUQR9bzFqyzuSjjbih39CINpbr592kb1ZbqlM
+    short-id: ac1d85c1
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - xiaohe
+  server: free.fugui.lol
+  port: 54075
+  udp: true
+  type: vless
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  servername: swdist.apple.com
+  client-fingerprint: ios
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - xiaohe
+  server: 162.19.192.89
+  port: 16622
+  udp: true
+  type: vmess
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /flow=
+    path: /
     headers:
-      Host: senflarelink-node-8f0f7s.pages.dev
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - xiaohe
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+- name: 🇭🇰 中国香港 (Hong Kong) 17 - xiaohe
   server: 185.71.216.94
   port: 2091
   udp: true
@@ -154,6 +188,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 12 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 13 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 14 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 15 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 16 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 17 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -173,5 +210,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 12 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 13 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 14 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 15 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 16 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 17 - xiaohe
 rules:
 - MATCH,PROXIES
