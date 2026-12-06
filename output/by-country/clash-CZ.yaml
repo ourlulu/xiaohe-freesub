@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 8c0690fc-6fc2-45fd-b41d-60ec999eb70f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
   server: 187.52.45.179
   port: 34812
   udp: true
@@ -19,14 +32,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 185.193.90.31
-  port: 443
-  udp: true
-  type: hysteria2
-  password: deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9
-  sni: vpn.line.sdcsduhsdhfgsdf.ru
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

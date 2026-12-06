@@ -6,6 +6,27 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "8c0690fc-6fc2-45fd-b41d-60ec999eb70f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
       "server": "187.52.45.179",
       "server_port": 34812,
       "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
@@ -25,18 +46,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "7acacc2cc9d3"
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
-      "server": "185.193.90.31",
-      "server_port": 443,
-      "password": "deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn.line.sdcsduhsdhfgsdf.ru",
-        "insecure": false
       }
     },
     {
