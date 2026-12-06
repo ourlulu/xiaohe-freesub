@@ -6,29 +6,9 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
       "server": "187.52.45.179",
       "server_port": 34812,
-      "uuid": "abf51bb0-d189-457f-b081-efc15a10a45d",
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
       "tls": {
         "enabled": true,
         "server_name": "cz2.jetstoreapp.ru",
@@ -45,6 +25,18 @@
       "transport": {
         "type": "grpc",
         "service_name": "7acacc2cc9d3"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
+      "server": "185.193.90.31",
+      "server_port": 443,
+      "password": "deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn.line.sdcsduhsdhfgsdf.ru",
+        "insecure": false
       }
     },
     {
