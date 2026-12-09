@@ -6,16 +6,16 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe",
-      "server": "132.243.242.216",
+      "server": "132.243.242.244",
       "server_port": 9543,
-      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+      "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
