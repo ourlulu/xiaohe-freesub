@@ -4,13 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe
-  server: trtn.fusetea.ir
-  port: 4050
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 172.67.167.179
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  tls: true
+  servername: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
 - name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   server: 123.31.38.177
   port: 19999
@@ -26,7 +34,7 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -38,24 +46,24 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

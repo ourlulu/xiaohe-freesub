@@ -42,7 +42,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: ''
 - name: 🇭🇺 匈牙利 (Hungary) 04 - xiaohe
-  server: 212.11.29.35
+  server: 87.229.35.17
   port: 1270
   udp: true
   type: vmess
