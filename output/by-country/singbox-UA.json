@@ -51,7 +51,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
-      "server": "178.94.237.9",
+      "server": "143.244.46.241",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -59,7 +59,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe",
-      "server": "143.244.46.241",
+      "server": "178.94.237.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
