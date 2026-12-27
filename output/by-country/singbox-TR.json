@@ -22,6 +22,19 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+      "server": "168.222.66.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
       "server": "168.222.66.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -34,7 +47,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
       "server": "168.222.66.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -51,19 +64,6 @@
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
-      "server": "168.222.66.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
@@ -90,47 +90,21 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 07 - xiaohe",
-      "server": "104.17.148.22",
-      "server_port": 8443,
-      "uuid": "06f8e342-d637-490e-9cb4-f47e2a53563e",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr63.msi-tech.ir",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "tr63.msi-tech.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 08 - xiaohe",
-      "server": "38.17.64.196",
+      "server": "38.17.65.162",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "uuid": "4be71a5d-e218-4eff-9c03-314744957519",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
+        "server_name": "tr01.importmsk.org",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
+          "public_key": "vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI",
+          "short_id": ""
         }
       }
     },
@@ -145,8 +119,7 @@
         "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 07 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 08 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 07 - xiaohe"
       ]
     },
     {
@@ -159,8 +132,7 @@
         "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 07 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 08 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
