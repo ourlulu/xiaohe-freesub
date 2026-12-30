@@ -38,7 +38,7 @@ proxies:
   sni: la.freeguard.org
   skip-cert-verify: false
 - name: 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
-  server: 31.57.98.7
+  server: 31.57.98.16
   port: 52014
   udp: true
   type: vless
