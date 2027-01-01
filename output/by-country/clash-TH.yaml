@@ -36,9 +36,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  server: 82.110.49.15
+  server: 82.110.49.6
   port: 11371
   udp: true
   type: vmess
@@ -49,7 +49,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   udp: true
   type: vmess
@@ -71,17 +71,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
+  server: 103.27.202.82
+  port: 443
+  udp: true
+  type: vless
+  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
+    short-id: 4cb9141a44121f49
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
-    path: /put
+    path: /hag
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
   server: 8.213.195.38
   port: 31674
   udp: true
@@ -105,6 +118,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,5 +132,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 rules:
 - MATCH,PROXIES
